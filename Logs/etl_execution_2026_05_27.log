@@ -1,0 +1,15 @@
+2026-05-27 16:52:32 | DEBUG | TestLogger | This is a DEBUG log - should go to file only
+2026-05-27 16:52:32 | INFO | TestLogger | This is an INFO log - should go to file and console
+2026-05-27 16:52:32 | ERROR | TestLogger | This is an ERROR log - should go to file and console
+2026-05-27 19:43:07 | INFO | logs/qa_execution.log | Environment: QA
+2026-05-27 19:43:07 | INFO | logs/qa_execution.log | CSV Path: D:/CSV_Data/peopledata.csv
+2026-05-27 19:43:07 | INFO | logs/qa_execution.log | Database Name: Testing
+2026-05-27 19:43:07 | INFO | logs/qa_execution.log | Retry Count: 2
+2026-05-27 20:13:06 | INFO | logs/qa_execution.log | Environment: QA
+2026-05-27 20:13:09 | INFO | logs/qa_execution.log | CSV Path: D:/CSV_Data/peopledata.csv
+2026-05-27 20:13:14 | INFO | logs/qa_execution.log | Database Name: Testing
+2026-05-27 20:13:16 | INFO | logs/qa_execution.log | Retry Count: 2
+2026-05-27 22:54:36 | INFO | logs/qa_execution.log | Environment: QA
+2026-05-27 22:54:36 | INFO | logs/qa_execution.log | CSV Path: D:/CSV_Data/peopledata.csv
+2026-05-27 22:54:36 | INFO | logs/qa_execution.log | Database Name: {'type': 'sqlserver', 'server': 'DESKTOP-UGUFQ2F\\SQLEXPRESS', 'port': 1433, 'authentication': 'windows', 'database_name': 'Testing', 'schema': 'dbo', 'table_name': 'peopledata', 'trust_server_certificate': True}
+2026-05-27 22:54:36 | INFO | logs/qa_execution.log | Retry Count: 2

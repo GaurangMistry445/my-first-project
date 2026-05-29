@@ -1,0 +1,40 @@
+environment: QA
+
+file_paths: 
+  report_path: reports/qa/
+
+data_sources:
+
+  source:
+    type: csv
+    path: "D:/CSV_Data/peopledata.csv"
+    delimiter: ","
+    encoding: utf-8
+    header: true
+
+  target:
+    type: sqlserver
+    server: DESKTOP-UGUFQ2F\SQLEXPRESS
+    port: 1433
+    authentication: windows
+    database_name: Testing
+    schema: dbo
+    table_name: peopledata
+    trust_server_certificate: true
+
+logging:
+  log_level: DEBUG
+  log_file: logs/qa_execution.log
+
+email:
+  sender: mistrygaurang68@hotmail.com
+  receiver: mistrygaurang68@hotmail.com
+
+execution:
+  retry_count: 2
+  timeout: 30
+
+reporting:
+  generate_excel: true
+  generate_html: true
+  report_folder: reports/qa/
